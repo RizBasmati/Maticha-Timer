@@ -1,4 +1,4 @@
-const firstMinute = 0.1; //nombre de minutes du timer
+const firstMinute = 25; //nombre de minutes du timer
 let time = firstMinute*60; //convertir 25min en secondes
 
 //on récupère des éléments HTML avec leur id
